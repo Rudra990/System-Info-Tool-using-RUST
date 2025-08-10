@@ -1,0 +1,6 @@
+[package]
+name = "system_info_tool_using_Rust"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
